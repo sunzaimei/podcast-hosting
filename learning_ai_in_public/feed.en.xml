@@ -12,7 +12,7 @@
       <link>https://sunzaimei.github.io/podcast-hosting/learning_ai_in_public</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:46:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:04:16 +0000</lastBuildDate>
     <itunes:author>Amelia Sun</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://sunzaimei.github.io/podcast-hosting/learning_ai_in_public/cover.png"/>
@@ -23,7 +23,7 @@
     <itunes:summary>Learning AI in public — notes, concepts, and papers I'm working through, explained in plain language. Audio overviews generated with NotebookLM from open-access sources, with credit and links.</itunes:summary>
     <item>
       <title>Google Gemini: Technical Deep Dive and Multimodal Architecture</title>
-      <description>A plain-language NotebookLM audio overview of Google Gemini's architecture. Based on public sources; see episode notes for references.</description>
+      <description>A plain-language NotebookLM audio overview of Google Gemini's architecture. Based on a third-party overview: "Google Unveils Gemini: A Technical Deep Dive into Next-Gen Multimodal AI and Its Capability Boundaries" — https://intl.cloud.baidu.com/en/article/9131101 . A plain-language discussion, not a reading of the original article.</description>
       <guid isPermaLink="false">https://sunzaimei.github.io/podcast-hosting/learning_ai_in_public/ep02.en.final.mp3</guid>
       <enclosure url="https://sunzaimei.github.io/podcast-hosting/learning_ai_in_public/ep02.en.final.mp3" length="13113453" type="audio/mpeg"/>
       <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
