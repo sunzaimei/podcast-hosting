@@ -12,7 +12,7 @@
       <link>https://sunzaimei.github.io/podcast-hosting/learning_ai_in_public</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:59:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 02:21:26 +0000</lastBuildDate>
     <itunes:author>Amelia Sun</itunes:author>
     <itunes:category text="Technology"/>
     <itunes:image href="https://sunzaimei.github.io/podcast-hosting/learning_ai_in_public/cover.png"/>
@@ -27,6 +27,9 @@
       <guid isPermaLink="false">https://sunzaimei.github.io/podcast-hosting/learning_ai_in_public/ep01.en.final.mp3</guid>
       <enclosure url="https://sunzaimei.github.io/podcast-hosting/learning_ai_in_public/ep01.en.final.mp3" length="11619395" type="audio/mpeg"/>
       <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
     </item>
   </channel>
 </rss>
